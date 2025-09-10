@@ -1,0 +1,245 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600;700;800&display=swap");
+@font-face {
+  font-family: "Nexa-Regular";
+  src: url("webFonts/Nexa-Regular/font.woff2") format("woff2"), url("webFonts/Nexa-Regular/font.woff") format("woff");
+}
+@font-face {
+  font-family: "Nexa-Bold";
+  src: url("webFonts/Nexa-Bold/font.woff2") format("woff2"), url("webFonts/Nexa-Bold/font.woff") format("woff");
+}
+@font-face {
+  font-family: "Nexa-Heavy";
+  src: url("webFonts/Nexa-Heavy/font.woff2") format("woff2"), url("webFonts/Nexa-Heavy/font.woff") format("woff");
+}
+body {
+  font-family: "Nexa-Regular", "Poppins", sans-serif !important;
+  background-color: #F4F6FA;
+}
+
+h5 {
+  font-size: 14px;
+}
+
+p.small {
+  line-height: 12px;
+  font-size: 10px;
+}
+
+.btn {
+  display: inline-block;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  background-color: transparent;
+  border: 1px solid transparent;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  border-radius: 0.375rem;
+}
+
+.btn-primary {
+  color: #FFFFFF !important;
+  background-color: #A8A8A8 !important;
+  border-color: #A8A8A8 !important;
+  padding: 0.625rem 2rem;
+}
+.btn-primary:hover {
+  color: #FFFFFF !important;
+  background-color: #1EC46B !important;
+  border-color: #07DD87 !important;
+}
+
+.btn-light {
+  color: #989EA7 !important;
+  background-color: #F4F6FB !important;
+  border-color: #D3D5DA;
+  padding: 0.625rem 2rem;
+}
+.btn-light:hover {
+  color: #FFFFFF !important;
+  background-color: #1EC46B !important;
+  border-color: #07DD87 !important;
+}
+
+.btn-outline-primary {
+  color: #414042 !important;
+  background-color: #F4F6FB !important;
+  border-color: #414042 !important;
+  padding: 0.625rem 2rem;
+}
+.btn-outline-primary:hover {
+  color: #FFFFFF !important;
+  background-color: #1EC46B !important;
+  border-color: #07DD87 !important;
+}
+
+.list-emails .email-item .card-body img {
+  height: 55px;
+  width: auto;
+}
+
+body {
+  background-color: #F4F6FA !important;
+}
+
+a, .link {
+  text-decoration: none;
+  color: inherit;
+}
+a:hover, .link:hover {
+  color: #05C46B;
+}
+
+hr {
+  border-top: 1px solid #DADCDE;
+}
+
+.text-transparent {
+  color: transparent !important;
+}
+
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.bg-dark {
+  background-color: #414042 !important;
+}
+
+header {
+  background-color: #414042;
+}
+
+section.form-wrapper h1 {
+  font-size: 1.125rem !important;
+  color: #414042 !important;
+}
+section.form-wrapper h2 {
+  font-size: 1rem !important;
+  color: #858796 !important;
+}
+section.form-wrapper .icon {
+  position: relative;
+  top: -2px;
+}
+section.form-wrapper .icon svg {
+  width: 22px !important;
+  margin-right: 4px;
+}
+section.form-wrapper .dropdown-menu {
+  border-radius: 0.375rem;
+}
+section.form-wrapper .dropdown-menu .dropdown-item {
+  display: block;
+  width: 100%;
+  padding: 0.25rem 1rem;
+  clear: both;
+  font-weight: 400;
+  color: #707070;
+  text-align: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  background-color: transparent;
+  border: 0;
+}
+section.form-wrapper .dropdown-menu.show {
+  display: block;
+  margin-top: 10px !important;
+}
+section.form-wrapper .form-select {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 2.25rem 0.5rem 0.75rem !important;
+  -moz-padding-start: calc(0.75rem - 3px);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #232E3C;
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  border: 1px solid #DADCDE;
+  border-radius: 0.375rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+section.form-wrapper .form-control {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  background-color: #fff;
+  background-clip: padding-box;
+  border: 1px solid #ced4da;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border-radius: 0.25rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+section.form-wrapper .btn-plus {
+  position: relative;
+  top: -2px;
+}
+section.form-wrapper .delete svg {
+  position: relative;
+  top: -3px;
+}
+section.form-wrapper .text-light {
+  color: #858796 !important;
+}
+section.form-wrapper .btnshow {
+  background-color: #e4e4e4;
+}
+section.form-wrapper .btn:hover {
+  background-color: #e4e4e4;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0px;
+  background-color: #ffffff;
+  min-width: 120px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  margin-top: 0px;
+  border-radius: 6px;
+  border: 1px solid #e6e9ec;
+}
+.dropdown-content p {
+  font-size: 0.875rem;
+  color: #707070;
+}
+.dropdown-content .icon-delete {
+  position: relative;
+  top: -2px;
+}
+
+.card {
+  border-radius: 0.375rem;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/*# sourceMappingURL=styles.css.map */
